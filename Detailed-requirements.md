@@ -1,26 +1,16 @@
-## Quick Start
+1. HPC CLuster (tested on Sun Grid Engine with Scientific Linux 7.2) or high performance desktop PC. 
 
-1. Install [`Nextflow`](https://www.nextflow.io/docs/latest/getstarted.html#installation) (`>=22.04.4.5706`)
+1. [`Nextflow`](https://www.nextflow.io/docs/latest/getstarted.html#installation) (`>=22.04.4.5706`)
 
-2. Install [`Singularity`](https://www.sylabs.io/guides/3.0/user-guide/) (you can follow [this tutorial](https://singularity-tutorial.github.io/01-installation/)).
+2. [`Singularity`](https://www.sylabs.io/guides/3.0/user-guide/) (you can follow [this tutorial](https://singularity-tutorial.github.io/01-installation/)).
 
-3. Clone the pipeline: 
+3. Premissions: grant access to QSample website URL and port from the cluster's queue. For instance, http://your_server_ip:8099. This is mandatory as it's the pipeline's way to send processed data to the local database through an internal API.   
 
-```bash
-git clone https://github.com/proteomicsunitcrg/atlas.git
-```
-## Global System Requirements: 
-- QSample Website: 
-    - Desktop PC or VM with Linux/Windows x64 platform. 
-    - Java >= 1.8.  
-    - mysql-server >= 14.14.
-    
-- QCloud Pipeline: 
-    - HPC Cluster running CentOS 7 x64. Do not install it in a desktop PC.
-    - Grant access to QCloud Website URL and port from the cluster's queue. For instance, http://your_server_ip:8090 (see QCloud Website Installation section). This is mandatory as it's the pipeline's way to send processed data to the local database through an internal API.   
-    - Singularity container >= 2.6.1.
-    - Nextflow >= 20.01.0.5264.
-    - At least 3GB free disk space.  
+
+
+
+
+- At least 3GB free disk space.  
 
 VIB questions: 
 
