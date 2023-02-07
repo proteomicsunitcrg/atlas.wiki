@@ -17,12 +17,4 @@ Storage needs:
  
 ## Permissions
 
-Grant access to QSample website URL and port from the cluster's queue. For instance, http://your_server_ip:8099 (defined [here](https://github.com/proteomicsunitcrg/qsample-server/blob/master/src/main/resources/application.yml). This is mandatory as it's the pipeline's way to send processed data to the local database through an internal API.   
-
-
-
-
-
-
-
-
+Grant access to QSample website URL and port from the cluster's queue. For instance, http://your_server_ip:8099 (defined [here](https://github.com/proteomicsunitcrg/qsample-server/blob/master/src/main/resources/application.yml) at `server` > `port` section). This is mandatory as it's the pipeline's way to send processed data to the local database through an internal API.   
