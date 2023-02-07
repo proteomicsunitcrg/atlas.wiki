@@ -5,9 +5,9 @@ Should be installed on:
 * High performance desktop PC (tested on Ubuntu 22.04.1 LTS). 
 
 Storage needs: 
-* The singularity containers: 3 GB.   
-* The github repo with the QSample server: around 150MB. 
-* Database: we have 4000 files in the system and the database is around 80MB (it does not scale up fast at all). 
+* Singularity containers: 3 GB.   
+* Github repo with the QSample server: around 150MB. 
+* Database: for 4000 files in the system, database is around 80MB (it does not scale up fast at all). 
 
 ## Software
 
