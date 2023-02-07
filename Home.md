@@ -28,3 +28,20 @@ Can I also configure a webserver to be access QSample from another machine or th
 * For almost 4000 files, 80 MB. 
 * Only tested at HPC Cluster. 
 * Linux Ubuntu and Centos7 and Ubuntu 22.04.1 LTS
+
+
+
+* Hardware:
+   * Space
+       * The github repo with the QSample server: around 150MB. 
+       * The singularity containers: 3 GB. 
+       * Database: we have 4000 files in the system and the database is around 80MB (it does not scale up fast at all). 
+    * Computational resources: 
+       * The pipeline should be installed in a HPC Cluster or a high performance PC with more than 16 cores. I did not tested it with such a PC. Only with our cluster. 
+       * At least 16GB of RAM. 
+* Software: 
+   * It should be installed in a Linux machine. I tested it with Centos7 and Ubuntu 22.04.1 LTS. 
+   * The server part of the QSample installs everything that is needed (MySQL, AngularJS and Spring Boot frameworks). It also puts everything available at http://localhost:8099/. 
+   * You can install the server in another VM if you want, for that you should only modifiy the URL and port ina config file. 
+   * Java version at least 18.0.
+   * Singularity at least 3.2.
