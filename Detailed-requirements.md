@@ -11,7 +11,7 @@ Storage needs:
 
 ## Software
 
-* Java version at least 18.0.
+* [`Java`](`>=18.0`).
 * [`Nextflow`](https://www.nextflow.io/docs/latest/getstarted.html#installation) (`>=22.04.4.5706`)
 * [`Singularity`](https://www.sylabs.io/guides/3.0/user-guide/) (you can follow [this tutorial](https://singularity-tutorial.github.io/01-installation/)).
  
