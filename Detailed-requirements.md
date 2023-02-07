@@ -1,4 +1,14 @@
+## Quick Start
 
+1. Install [`Nextflow`](https://www.nextflow.io/docs/latest/getstarted.html#installation) (`>=22.04.4.5706`)
+
+2. Install [`Singularity`](https://www.sylabs.io/guides/3.0/user-guide/) (you can follow [this tutorial](https://singularity-tutorial.github.io/01-installation/)).
+
+3. Clone the pipeline: 
+
+```bash
+git clone https://github.com/proteomicsunitcrg/atlas.git
+```
 ## Global System Requirements: 
 - QSample Website: 
     - Desktop PC or VM with Linux/Windows x64 platform. 
