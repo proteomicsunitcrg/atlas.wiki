@@ -10,3 +10,21 @@
     - Singularity container >= 2.6.1.
     - Nextflow >= 20.01.0.5264.
     - At least 3GB free disk space.  
+
+VIB questions: 
+
+```
+For hardware:
+- do you know what space does the container take and at what pace does the mysql database scale up (how much space for 10, 100, 1000 files?
+- what do you need in terms of processors and RAM to have the system run comfortably (without any hiccups)?
+For software:
+It should be a linux machine (any type of linux in particular?).
+Does the image install mysql and all software to get the webpage on localhost working?
+Can I also configure a webserver to be access QSample from another machine or the point is really to have everything in one machine?
+```
+
+
+* Container, around 150MB. 
+* For almost 4000 files, 80 MB. 
+* Only tested at HPC Cluster. 
+* Linux Ubuntu and Centos7 and Ubuntu 22.04.1 LTS
