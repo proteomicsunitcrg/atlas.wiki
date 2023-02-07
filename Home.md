@@ -45,3 +45,6 @@ Can I also configure a webserver to be access QSample from another machine or th
    * You can install the server in another VM if you want, for that you should only modifiy the URL and port ina config file. 
    * Java version at least 18.0.
    * Singularity at least 3.2.
+
+
+OK, I see your point. So the question is: what kind of data would you send to the QSample? For what I observed, for samples with quite a lot of variable modifications we need the cluster. But if you regularly send data with up to three variable modifications I think that you can safely use a Desktop PC. I tested all the QSample system (pipeline+server) in a old laptop with Ubuntu and it worked (but slow). So I think that in a more powerfull Desktop PC it's going to work if you send files, as I said, up to 3 var. mods. So the workflows you will not able to use probably will we the ones with Phospho mods (STY), TMT and SILAC. However, for workflows like general proteome with DDA and DIA it will work fine. For this last case, the Desktop PC I think that should have at least 16GB RAM and 8 cores. What do you think? 
