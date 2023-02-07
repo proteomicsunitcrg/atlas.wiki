@@ -7,7 +7,7 @@ Should be installed on:
 Storage needs: 
 * Singularity containers: 3 GB.   
 * Github repo with the [QSample server](https://github.com/proteomicsunitcrg/qsample-server): around 150MB. 
-* Database: for 4000 files in the system, database is around 80MB (it does not scale up fast at all). 
+* Database: for 4000 sample files is around 80MB (it does not scale up fast at all). 
 
 ## Software
 
