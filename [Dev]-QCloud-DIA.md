@@ -8,8 +8,8 @@
 5. [QC Metrics and Calculations](#qc-metrics-and-calculations)
 6. [Annex 1 – report.stats.tsv Parameters](#annex-1--reportstatstsv-parameters)
 7. [Annex 2 – report.tsv Parameters](#annex-2--reporttsv-parameters)
-8. [Annex 3 - QSample paper]
-9. [Annex 4 - Sample prep]
+8. [Annex 3 - QSample paper](#annex-3--qsample-paper)
+9. [Annex 4 - Sample prep](#annex-4--sample-prep)
 
 ---
 
@@ -257,9 +257,7 @@ report.stats.tsv, version 1.9.2
 
 [qsample-an-automated-system-for-rapid-monitoring-of-quality-indicators-in-proteomics-samples.pdf](https://github.com/user-attachments/files/22905229/qsample-an-automated-system-for-rapid-monitoring-of-quality-indicators-in-proteomics-samples.pdf)
 
-## Annex 4 - Sample prep
-
-Sample prep: 
+## Annex 3 – Sample prep
 
 µPAC NEO HPLC 50cm Nano LC Thermo P/N cCOL-nano050NeoB
 Easy-Spray nanoFlowEmitter 10 µm ID W/o Transfer Line
