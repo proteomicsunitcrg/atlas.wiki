@@ -257,7 +257,7 @@ report.stats.tsv, version 1.9.2
 
 [qsample-an-automated-system-for-rapid-monitoring-of-quality-indicators-in-proteomics-samples.pdf](https://github.com/user-attachments/files/22905229/qsample-an-automated-system-for-rapid-monitoring-of-quality-indicators-in-proteomics-samples.pdf)
 
-## Annex 3 – Sample prep
+## Annex 4 – Sample prep
 
 µPAC NEO HPLC 50cm Nano LC Thermo P/N cCOL-nano050NeoB
 Easy-Spray nanoFlowEmitter 10 µm ID W/o Transfer Line
