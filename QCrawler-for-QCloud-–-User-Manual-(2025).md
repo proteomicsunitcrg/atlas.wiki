@@ -1,8 +1,7 @@
-# QCrawler for QCloud – User Manual (2025)
 
 ========================================================
 
-# QUICK START GUIDE (FOR IMPATIENT USERS)
+# QUICK START GUIDE
 
 ========================================================
 
