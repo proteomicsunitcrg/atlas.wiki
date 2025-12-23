@@ -1,4 +1,4 @@
-## General MS Metrics (extracted from `mzML` file)
+## Metrics extracted from `mzML` file
 
 | QC Metric | Calculation Method | Source Data | Formula/Logic | Units | Notes |
 |-----------|-------------------|-------------|---------------|-------|-------|
