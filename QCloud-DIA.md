@@ -32,8 +32,6 @@
 |-----------|-------------------|-------------|---------------|-------|-------|
 | **Number of Proteins** | Row count excluding header | protein.tsv | `wc -l protein.tsv - 1` | Count | Total lines minus header |
 | **Number of Peptides** | Row count excluding header | peptide.tsv | `wc -l peptide.tsv - 1` | Count | Total lines minus header |
-| **Number of PSMs** | Row count excluding header | psm.tsv | `wc -l psm.tsv - 1` | Count | Total lines minus header |
-
 
 ---
 
