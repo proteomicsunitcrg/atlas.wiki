@@ -12,25 +12,25 @@ Documents how every QC metric is computed in the Atlas pipeline using `DIA-NN (v
 
 ## DIA-NN Specific Metrics
 
-### Individual Peptide Metrics from `report.tsv`
+### Individual Peptide Metrics from `DIA-NN 1.9.2 report.tsv`
 
 | QC Metric | Calculation Method | Source Data | Formula/Logic | Units | Notes |
 |-----------|-------------------|-------------|---------------|-------|-------|
 | **Peptide Area** | Direct extraction from DIA-NN report | report.tsv, column 27 (Precursor.Quantity) | `awk -F'\t' '{print $27}'` per peptide | Intensity | Converted to E-notation format (e.g., 2.2683E8) |
 | **Peptide Retention Time** | RT conversion from minutes to seconds | report.tsv, column 30 (RT) | `RT_minutes * 60` | Seconds | Original RT in minutes multiplied by 60 |
 
-### Global DIA-NN Metrics from report.stats.tsv
+### Global DIA-NN Metrics from `DIA-NN 1.9.2 report.stats.tsv`
 
 | QC Metric | Calculation Method | Source Data | Formula/Logic | Units | Notes |
 |-----------|-------------------|-------------|---------------|-------|-------|
-| **Points per Peak** | FWHM scans multiplied by 3 | report.stats.tsv, FWHM.scans column | `FWHM.scans * 3` | Points | Calculated using awk |
-| **Median FWHM** | FWHM RT converted to seconds | report.stats.tsv, FWHM.RT column | `FWHM.RT * 60` | Seconds | RT in minutes converted to seconds |
+| **FWHM scans** | Direct extraction | report.stats.tsv, FWHM.scans column | `FWHM.scans * 3` | Points | Calculated using awk |
+| **FWHM sec** | FWHM RT converted to seconds | report.stats.tsv, FWHM.RT column | `FWHM.RT * 60` | Seconds | RT in minutes converted to seconds |
 | **Median Mass Accuracy MS1** | Direct extraction | report.stats.tsv, Median.Mass.Acc.MS1 | Direct value | ppm | Raw value from DIA-NN stats |
 | **Median Mass Accuracy MS2** | Direct extraction | report.stats.tsv, Median.Mass.Acc.MS2 | Direct value | ppm | Raw value from DIA-NN stats |
 | **Proteins Identified** | Direct count | report.stats.tsv, Proteins.Identified | Direct value | Count | Total protein identifications |
 | **Precursors Identified** | Direct count | report.stats.tsv, Precursors.Identified | Direct value | Count | Total precursor identifications |
 
-## FragPipe Specific Metrics (extract_fragpipe_metrics.nf)
+## FragPipe Specific Metrics from `v.22.0`
 
 | QC Metric | Calculation Method | Source Data | Formula/Logic | Units | Notes |
 |-----------|-------------------|-------------|---------------|-------|-------|
