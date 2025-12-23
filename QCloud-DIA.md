@@ -1,5 +1,3 @@
-# Atlas Pipeline – QCloud DIA Documentation
-
 Documents how every QC metric is computed in the Atlas pipeline using `DIA-NN (version 1.9.2)`.
 
 ## General MS Metrics (extracted from `mzML` file)
