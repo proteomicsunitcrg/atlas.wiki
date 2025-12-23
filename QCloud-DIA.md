@@ -2,7 +2,7 @@
 
 Documents how every QC metric is computed in the Atlas pipeline using `DIA-NN (version 1.9.2)`.
 
-## General MS Metrics 
+## General MS Metrics (extracted from `mzML` file)
 
 | QC Metric | Calculation Method | Source Data | Formula/Logic | Units | Notes |
 |-----------|-------------------|-------------|---------------|-------|-------|
