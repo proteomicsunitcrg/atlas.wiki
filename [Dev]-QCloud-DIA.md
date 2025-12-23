@@ -2,7 +2,7 @@
 
 ## QC Metrics and Calculations
 
-This table documents how every QC metric is computed in the Atlas pipeline, based on the extract_metadata.nf and extract_diann_metrics.nf modules.
+This table documents how every QC metric is computed in the Atlas pipeline.
 
 ## General MS Metrics (extract_metadata.nf)
 
