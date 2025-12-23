@@ -9,8 +9,8 @@ This table documents how every QC metric is computed in the Atlas pipeline.
 | QC Metric | Calculation Method | Source Data | Formula/Logic | Units | Notes |
 |-----------|-------------------|-------------|---------------|-------|-------|
 | **Total Ion Current (TIC)** | Sum of all TIC values from mzML | mzML file, CV term MS:1000285 | `grep 'MS:1000285' mzML \| sum all values` | Intensity units | Extracted using grep from mzML, summed as integer |
-| **Median Injection Time MS1** | Median of all MS1 injection times | mzML file, MS level 1 scans | `grep MS:1000511.*value="1" \| grep MS:1000927 \| average` | Milliseconds | Uses grep to find MS1 scans, then averages injection times |
-| **Median Injection Time MS2** | Median of all MS2 injection times | mzML file, MS level 2 scans | `grep MS:1000511.*value="2" \| grep MS:1000927 \| average` | Milliseconds | Uses grep to find MS2 scans, then averages injection times |
+| **Median Injection Time MS1** | Median of all MS1 injection times | mzML file, MS level 1 scans | `grep MS:1000511.*value="1" \| grep MS:1000927 \| average` | Milliseconds | Uses grep to find MS1 scans, then computes the median injection time |
+| **Median Injection Time MS2** | Median of all MS2 injection times | mzML file, MS level 2 scans | `grep MS:1000511.*value="2" \| grep MS:1000927 \| average` | Milliseconds | Uses grep to find MS2 scans, then computes the median injection time |
 | **MS2 Scan Count** | Count of MS2 spectra | mzML file, MS level 2 scans | `grep -c 'MS:1000511.*value="2"'` | Count | Direct count using grep |
 
 ## DIA-NN Specific Metrics (extract_diann_metrics.nf)
