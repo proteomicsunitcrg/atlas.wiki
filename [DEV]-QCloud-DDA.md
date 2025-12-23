@@ -15,10 +15,7 @@
 | QC Metric | Calculation Method | Source Data | Formula/Logic | Units | Notes |
 |-----------|-------------------|-------------|---------------|-------|-------|
 | **Number of Protein Groups** | Row count excluding header | protein.tsv | `wc -l protein.tsv - 1` | Count | Each row represents a protein group identified by ProteinProphet |
-| **Protein Group with Max Peptides** | Maximum value in Peptide Count column | protein.tsv, column: Peptide Count | `max(Peptide Count)` | Count | Protein group with most supporting peptides |
-| **Median Protein Coverage** | Median of Coverage column | protein.tsv, column: Coverage | `median(Coverage)` | Percentage | Median sequence coverage across all protein groups |
 | **Proteins with Single Peptide** | Count of protein groups with 1 peptide | protein.tsv, column: Peptide Count | `count(Peptide Count == 1)` | Count | Number of one-hit wonders |
-| **Median Protein Probability** | Median of Protein Probability column | protein.tsv, column: Protein Probability | `median(Protein Probability)` | Probability (0-1) | Median ProteinProphet probability score |
 
 ### Metrics from `peptide.tsv`
 
