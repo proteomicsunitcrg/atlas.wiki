@@ -2,9 +2,9 @@
 
 ## QC Metrics and Calculations
 
-This table documents how every QC metric is computed in the Atlas pipeline.
+This table documents how every QC metric is computed in the Atlas pipeline using DIA-NN (version 1.9.2).
 
-## General MS Metrics (extract_metadata.nf)
+## General MS Metrics 
 
 | QC Metric | Calculation Method | Source Data | Formula/Logic | Units | Notes |
 |-----------|-------------------|-------------|---------------|-------|-------|
