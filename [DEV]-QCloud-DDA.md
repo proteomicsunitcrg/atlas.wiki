@@ -34,9 +34,7 @@
 
 ## QC01 Reference Peptides (BSA)
 
-**Source**: `atlas-config/atlas-test/assets/qcloud_qc01.tsv`
-
-| Short Name | Sequence | m/z (M0) |
+| Short Name | Sequence | m/z  |
 |------------|----------|----------|
 | LVN | LVNELTEFAK | 582.31897 |
 | HLV | HLVDEPQNLIK | 653.3617 |
@@ -49,15 +47,11 @@
 | YIC | YIC(Carbamidomethyl)DNQDTISSK | 722.32466 |
 | NEC | NEC(Carbamidomethyl)FLSHK | 517.73983 |
 
-**Note**: All cysteines are carbamidomethylated (fixed modification). Each peptide's area, RT, and mass accuracy are tracked independently as separate QC metrics.
-
 ---
 
 ## QC02 Reference Peptides (HeLa)
 
-**Source**: `atlas-config/atlas-test/assets/qcloud_qc02.tsv`
-
-| Short Name | Sequence | m/z (M0) |
+| Short Name | Sequence | m/z  |
 |------------|----------|----------|
 | YAE | YAEAVTR | 405.21124 |
 | TPA | TPAQFDADELR | 631.80422 |
