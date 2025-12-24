@@ -1,4 +1,4 @@
-## Metrics extracted from `mzML` file (xmllint, awk, datamash)
+## Metrics extracted from `mzML`
 
 | QC Metric | Calculation Method | Source Data | Formula/Logic | Units | Notes |
 |-----------|-------------------|-------------|---------------|-------|-------|
@@ -15,7 +15,7 @@
 
 | QC Metric | Calculation Method | Source Data | Formula/Logic | Units | Notes |
 |-----------|-------------------|-------------|---------------|-------|-------|
-| **Peptide Area (per-peptide)** | Log2 transformation of individual peptide peak areas | combined_ion.tsv, Intensity column (22) | `log2(Intensity)` for each reference peptide | log2 scale | **CLARIFICATION**: Individual log2 area values tracked for each of the 10 BSA reference peptides separately. **NOT a median across peptides** - each peptide is monitored independently. Example: LVN peptide shown below. |
+| **Peptide Area (per-peptide)** | Log2 transformation of individual peptide peak areas | combined_ion.tsv, Intensity column (22) | `log2(Intensity)` for each reference peptide | log2 scale | log2 area values tracked for each of the 10 BSA reference peptides separately. |
 | **LVN Peptide Area (log2)** | Log2 transformation of LVNELTEFAK peak area | combined_ion.tsv, Modified Sequence = LVNELTEFAK | `grep "LVNELTEFAK" \| log2(Intensity)` | log2 scale | Specific monitoring peptide for BSA; primary QC peptide. One of 10 individual peptide area metrics tracked separately. |
 | **Mass Accuracy (ppm)** | Per-peptide mass error | psm.tsv, columns 14 & 16 | `((Observed M/Z - Calculated M/Z) / Calculated M/Z) × 10⁶` | ppm | Calculated per monitored peptide using best PSM (sorted by Hyperscore) |
 | **Retention Time (RT)** | Observed retention time | combined_ion.tsv, Apex RT column (20) | Direct extraction | Seconds | Chromatographic retention time for each monitored peptide |
