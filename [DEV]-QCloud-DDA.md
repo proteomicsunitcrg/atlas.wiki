@@ -1,4 +1,4 @@
-## Metrics extracted from `mzML` file (xmllint, awk, datamash)
+## Metrics extracted from `mzML` file 
 
 | QC Metric | Calculation Method | Source Data | Formula/Logic | Units | Notes |
 |-----------|-------------------|-------------|---------------|-------|-------|
