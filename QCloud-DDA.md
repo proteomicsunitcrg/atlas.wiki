@@ -18,7 +18,7 @@
 | **Peptide Area (per-peptide)** | Log2 transformation of individual peptide peak areas | combined_ion.tsv, Intensity column (22) | `log2(Intensity)` for each reference peptide | log2 scale | log2 area values tracked for each of the 10 BSA reference peptides separately. |
 | **LVN Peptide Area (log2)** | Log2 transformation of LVNELTEFAK peak area | combined_ion.tsv, Modified Sequence = LVNELTEFAK | `grep "LVNELTEFAK" \| log2(Intensity)` | log2 scale | Specific monitoring peptide for BSA; primary QC peptide. One of 10 individual peptide area metrics tracked separately. |
 | **Mass Accuracy (ppm)** | Per-peptide mass error | psm.tsv, columns 14 & 16 | `((Observed M/Z - Calculated M/Z) / Calculated M/Z) × 10⁶` | ppm | Calculated per monitored peptide using best PSM (sorted by Hyperscore) |
-| **Retention Time (RT)** | Observed retention time | combined_ion.tsv, Apex RT column (20) | Direct extraction | Seconds | Chromatographic retention time for each monitored peptide |
+| **Retention Time (RT)** | Observed retention time | combined_ion.tsv, Apex RT column (20) | Direct extraction | Seconds | Chromatographic retention time for each monitored peptide. Converted to min when inserted into the database. |
 
 ### QC02 Metrics (HeLa Standard) - MSFragger, ProteinProphet, IonQuant
 
@@ -28,7 +28,7 @@
 | **# Proteins** | Row count excluding header | protein.tsv | `wc -l protein.tsv - 1` | Count | Protein groups after ProteinProphet parsimony |
 | **# Peptides** | Row count excluding header | peptide.tsv | `wc -l peptide.tsv - 1` | Count | Unique peptide sequences identified |
 | **Mass Accuracy (ppm)** | Per-peptide mass error | psm.tsv, columns 14 & 16 | `((Observed M/Z - Calculated M/Z) / Calculated M/Z) × 10⁶` | ppm | Calculated per monitored peptide using best PSM (sorted by Hyperscore) |
-| **Retention Time (RT)** | Observed retention time | combined_ion.tsv, Apex RT column (20) | Direct extraction | Seconds | Chromatographic retention time for each monitored peptide |
+| **Retention Time (RT)** | Observed retention time | combined_ion.tsv, Apex RT column (20) | Direct extraction | Seconds | Chromatographic retention time for each monitored peptide. Converted to min when inserted into the database. |
 
 ---
 
