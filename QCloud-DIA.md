@@ -13,7 +13,7 @@
 | QC Metric | Calculation Method | Source Data | Formula/Logic | Units | Notes |
 |-----------|-------------------|-------------|---------------|-------|-------|
 | **Peptide Area** | Direct extraction from DIA-NN report | report.tsv, column 27 (Precursor.Quantity) | `awk -F'\t' '{print $27}'` per peptide | Intensity | Converted to E-notation format (e.g., 2.2683E8) |
-| **Peptide Retention Time** | RT conversion from minutes to seconds | report.tsv, column 30 (RT) | `RT_minutes * 60` | Seconds | Original RT in minutes multiplied by 60 |
+| **Peptide Retention Time** | RT as it is in the report.tsv | report.tsv, column 30 (RT) | `RT_minutes` | Minutes | Original RT in minutes |
 
 ### Metrics from `DIA-NN 1.9.2 report.stats.tsv`
 
