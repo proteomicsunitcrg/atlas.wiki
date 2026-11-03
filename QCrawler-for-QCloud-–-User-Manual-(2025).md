@@ -76,10 +76,10 @@ QCrawler runs on:
 
 Your IT department must allow outbound access to:
 
-| Purpose                     | Address               | Port |
-|-----------------------------|------------------------|------|
-| QCloud API authentication  | http://qcloud2.crg.eu | 8080 |
-| SFTP raw data transfer     | sftp.qcloud.crg.es    | 22   |
+| Purpose                          | Address               | Port |
+|----------------------------------|------------------------|------|
+| QCloud API and automatic updates | https://qcloud2.crg.eu | 443  |
+| SFTP raw data transfer           | sftp.qcloud.crg.es    | 22   |
 
 QCrawler requires read/write permission on the local acquisition folder.
 
@@ -196,7 +196,7 @@ QCrawler must remain running for continuous operation.
 # 8. Troubleshooting
 
 ### QCrawler cannot connect
-- Check that port **8080** is open and not filtered by a proxy.
+- Check that port **443 (HTTPS)** is open and not filtered by a firewall or proxy.
 
 ### Files are not uploaded  
 Verify:
@@ -211,7 +211,36 @@ Verify:
 Refer to the log panel for error messages.  
 If problems persist, contact support.
 
-# 9. Contact
+# 9. Automatic Updates (v1.0.16 and later)
+
+QCrawler can check for and install new versions by itself. You always decide when the update is applied.
+
+### What you will see on start-up
+
+When QCrawler starts, it quietly checks the update server in the background. A banner in the top-right corner shows the result:
+
+| Banner | Meaning |
+|---|---|
+| **Update available: vX** + *Download update* button | A newer version exists. |
+| **Up to date (vX)** + disabled button | You already have the newest version. |
+| **Update check failed (offline?)** + disabled button | The update server could not be reached (e.g. no internet connection). Normal operation is not affected. |
+
+### Applying an update
+
+1. Click **Download update** when it suits you. QCrawler downloads the new program file to a temporary folder and verifies its integrity (SHA256 checksum) against the published values.
+2. Once the file is verified, the banner changes to **vX ready** and the button becomes **Restart to apply**.
+3. Click **Restart to apply** at a convenient moment. If monitoring is running, QCrawler will first ask you to press STOP and wait until the current upload finishes — an update never interrupts a transfer.
+4. QCrawler closes, replaces the program file, and starts again with the new version.
+
+### If the automatic update fails (manual update)
+
+1. Download the newest program file from **https://qcloud2.crg.eu/downloads/** — the current file name is published in `QCrawler-latest.txt` in the same folder (e.g. `QCrawler-1-0-16.exe`).
+2. (Optional but recommended) Verify its SHA256 checksum against `SHA256SUMS.txt` in the same folder.
+3. Close QCrawler, replace the old **QCrawler.exe** with the new file, and start it again.
+
+**Note:** QCrawler versions older than 1.0.16 do not have the update banner. Install 1.0.16 manually once — from then on, every newer version can be applied from inside the application.
+
+# 10. Contact
 
 For assistance, questions, or reporting issues:
 
